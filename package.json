@@ -1,0 +1,17 @@
+{
+  "name": "wt2-4-student",
+  "version": "1.0.0",
+  "description": "Variant 4 Personal Finance Tracker — A1 deposit calculator on plain Node.js",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {},
+  "private": true
+}
