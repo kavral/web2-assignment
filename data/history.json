@@ -590,5 +590,152 @@
       ]
     },
     "createdAt": "2026-12-15T05:06:53.990Z"
+  },
+  {
+    "id": "5860dea1-a4e5-48cb-8366-260190804ad3",
+    "input": {
+      "initialAmount": 1000,
+      "monthlyTopUp": 100,
+      "annualRate": 12,
+      "months": 2,
+      "capitalization": "monthly"
+    },
+    "result": {
+      "finalBalance": 1221.1,
+      "totalContributed": 1200,
+      "interestEarned": 21.09999999999991,
+      "category": "compound",
+      "categoryLabel": "Compound growth",
+      "capitalization": "monthly",
+      "schedule": [
+        {
+          "month": 1,
+          "openingBalance": 1000,
+          "interest": 10,
+          "topUp": 100,
+          "closingBalance": 1110
+        },
+        {
+          "month": 2,
+          "openingBalance": 1110,
+          "interest": 11.1,
+          "topUp": 100,
+          "closingBalance": 1221.1
+        }
+      ]
+    },
+    "createdAt": "2026-12-18T10:27:40.746Z"
+  },
+  {
+    "id": "7266df34-5846-4246-871b-613a4b21d73b",
+    "input": {
+      "initialAmount": 123,
+      "monthlyTopUp": 12,
+      "annualRate": 1,
+      "months": 3,
+      "capitalization": "monthly"
+    },
+    "result": {
+      "finalBalance": 159.3377646545139,
+      "totalContributed": 159,
+      "interestEarned": 0.33776465451390436,
+      "category": "compound",
+      "categoryLabel": "Compound growth",
+      "capitalization": "monthly",
+      "schedule": [
+        {
+          "month": 1,
+          "openingBalance": 123,
+          "interest": 0.10250000000000001,
+          "topUp": 12,
+          "closingBalance": 135.10250000000002
+        },
+        {
+          "month": 2,
+          "openingBalance": 135.10250000000002,
+          "interest": 0.11258541666666669,
+          "topUp": 12,
+          "closingBalance": 147.21508541666668
+        },
+        {
+          "month": 3,
+          "openingBalance": 147.21508541666668,
+          "interest": 0.12267923784722225,
+          "topUp": 12,
+          "closingBalance": 159.3377646545139
+        }
+      ]
+    },
+    "createdAt": "2026-12-18T10:28:32.180Z"
+  },
+  {
+    "id": "f81d4a50-041a-4b90-8194-a8755f4ea048",
+    "input": {
+      "initialAmount": 1000,
+      "monthlyTopUp": 100,
+      "annualRate": 12,
+      "months": 2,
+      "capitalization": "monthly"
+    },
+    "result": {
+      "finalBalance": 1221.1,
+      "totalContributed": 1200,
+      "interestEarned": 21.09999999999991,
+      "category": "compound",
+      "categoryLabel": "Compound growth",
+      "capitalization": "monthly",
+      "schedule": [
+        {
+          "month": 1,
+          "openingBalance": 1000,
+          "interest": 10,
+          "topUp": 100,
+          "closingBalance": 1110
+        },
+        {
+          "month": 2,
+          "openingBalance": 1110,
+          "interest": 11.1,
+          "topUp": 100,
+          "closingBalance": 1221.1
+        }
+      ]
+    },
+    "createdAt": "2026-12-18T10:32:29.446Z"
+  },
+  {
+    "id": "2c9b1893-d808-4211-9026-3002d1f39c1b",
+    "input": {
+      "initialAmount": 100000,
+      "monthlyTopUp": 100,
+      "annualRate": 12,
+      "months": 2,
+      "capitalization": "monthly"
+    },
+    "result": {
+      "finalBalance": 102211,
+      "totalContributed": 100200,
+      "interestEarned": 2011,
+      "category": "compound",
+      "categoryLabel": "Compound growth",
+      "capitalization": "monthly",
+      "schedule": [
+        {
+          "month": 1,
+          "openingBalance": 100000,
+          "interest": 1000,
+          "topUp": 100,
+          "closingBalance": 101100
+        },
+        {
+          "month": 2,
+          "openingBalance": 101100,
+          "interest": 1011,
+          "topUp": 100,
+          "closingBalance": 102211
+        }
+      ]
+    },
+    "createdAt": "2026-12-18T10:32:42.775Z"
   }
 ]
