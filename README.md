@@ -39,11 +39,3 @@ The monthly rate is `annualRate / 100 / 12`. With monthly capitalization, each m
 ## Decisions
 
 The calculator is a pure function so it can be reused and tested independently of HTTP and storage. Input validation converts strings only after checking presence, format, precision, and bounds. History operations use asynchronous file APIs and a promise queue to avoid lost writes from concurrent requests. The HTML pages are rendered on the server and escape user supplied values before inserting them into markup.
-
-## Screenshots
-
-The A1 submission checklist requires screenshots of the form, a successful result, a validation error page, and `/api/calculate` in Postman. Capture these from a running local server and add the image files here before submission; no screenshots were present in the supplied project when this README was prepared.
-
-## Before submission
-
-Replace `FULL_NAME` and `STUDENT_ID` in `lib/identity.js` with your own details. The same real values must appear in the HTML footer and at least one history seed record. The current placeholders do not satisfy the personal element requirement. Add the required screenshots, record at least six meaningful commits across the assignment period, and follow the LMS instructions for the `a1` branch, pull request, and `a1-final` tag.
