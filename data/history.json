@@ -737,5 +737,362 @@
       ]
     },
     "createdAt": "2026-12-18T10:32:42.775Z"
+  },
+  {
+    "id": "96fcad90-a8f5-4f68-9e91-4f5af8acae35",
+    "input": {
+      "initialAmount": 100000,
+      "monthlyTopUp": 100,
+      "annualRate": 12,
+      "months": 2,
+      "capitalization": "monthly"
+    },
+    "result": {
+      "finalBalance": 102211,
+      "totalContributed": 100200,
+      "interestEarned": 2011,
+      "category": "compound",
+      "categoryLabel": "Compound growth",
+      "capitalization": "monthly",
+      "schedule": [
+        {
+          "month": 1,
+          "openingBalance": 100000,
+          "interest": 1000,
+          "topUp": 100,
+          "closingBalance": 101100
+        },
+        {
+          "month": 2,
+          "openingBalance": 101100,
+          "interest": 1011,
+          "topUp": 100,
+          "closingBalance": 102211
+        }
+      ]
+    },
+    "createdAt": "2026-12-18T11:55:04.896Z"
+  },
+  {
+    "id": "d83b14a2-2538-48bf-bc9a-077c9eb006b6",
+    "input": {
+      "initialAmount": 45678,
+      "monthlyTopUp": 456789,
+      "annualRate": 1,
+      "months": 23,
+      "capitalization": "monthly"
+    },
+    "result": {
+      "finalBalance": 10649579.050118579,
+      "totalContributed": 10551825,
+      "interestEarned": 97754.0501185786,
+      "category": "compound",
+      "categoryLabel": "Compound growth",
+      "capitalization": "monthly",
+      "schedule": [
+        {
+          "month": 1,
+          "openingBalance": 45678,
+          "interest": 38.065000000000005,
+          "topUp": 456789,
+          "closingBalance": 502505.065
+        },
+        {
+          "month": 2,
+          "openingBalance": 502505.065,
+          "interest": 418.75422083333336,
+          "topUp": 456789,
+          "closingBalance": 959712.8192208334
+        },
+        {
+          "month": 3,
+          "openingBalance": 959712.8192208334,
+          "interest": 799.7606826840279,
+          "topUp": 456789,
+          "closingBalance": 1417301.5799035174
+        },
+        {
+          "month": 4,
+          "openingBalance": 1417301.5799035174,
+          "interest": 1181.084649919598,
+          "topUp": 456789,
+          "closingBalance": 1875271.664553437
+        },
+        {
+          "month": 5,
+          "openingBalance": 1875271.664553437,
+          "interest": 1562.7263871278642,
+          "topUp": 456789,
+          "closingBalance": 2333623.3909405647
+        },
+        {
+          "month": 6,
+          "openingBalance": 2333623.3909405647,
+          "interest": 1944.6861591171373,
+          "topUp": 456789,
+          "closingBalance": 2792357.077099682
+        },
+        {
+          "month": 7,
+          "openingBalance": 2792357.077099682,
+          "interest": 2326.964230916402,
+          "topUp": 456789,
+          "closingBalance": 3251473.0413305983
+        },
+        {
+          "month": 8,
+          "openingBalance": 3251473.0413305983,
+          "interest": 2709.5608677754985,
+          "topUp": 456789,
+          "closingBalance": 3710971.602198374
+        },
+        {
+          "month": 9,
+          "openingBalance": 3710971.602198374,
+          "interest": 3092.476335165312,
+          "topUp": 456789,
+          "closingBalance": 4170853.078533539
+        },
+        {
+          "month": 10,
+          "openingBalance": 4170853.078533539,
+          "interest": 3475.7108987779493,
+          "topUp": 456789,
+          "closingBalance": 4631117.789432317
+        },
+        {
+          "month": 11,
+          "openingBalance": 4631117.789432317,
+          "interest": 3859.264824526931,
+          "topUp": 456789,
+          "closingBalance": 5091766.054256844
+        },
+        {
+          "month": 12,
+          "openingBalance": 5091766.054256844,
+          "interest": 4243.138378547371,
+          "topUp": 456789,
+          "closingBalance": 5552798.192635392
+        },
+        {
+          "month": 13,
+          "openingBalance": 5552798.192635392,
+          "interest": 4627.33182719616,
+          "topUp": 456789,
+          "closingBalance": 6014214.524462588
+        },
+        {
+          "month": 14,
+          "openingBalance": 6014214.524462588,
+          "interest": 5011.845437052157,
+          "topUp": 456789,
+          "closingBalance": 6476015.36989964
+        },
+        {
+          "month": 15,
+          "openingBalance": 6476015.36989964,
+          "interest": 5396.679474916367,
+          "topUp": 456789,
+          "closingBalance": 6938201.049374556
+        },
+        {
+          "month": 16,
+          "openingBalance": 6938201.049374556,
+          "interest": 5781.83420781213,
+          "topUp": 456789,
+          "closingBalance": 7400771.8835823685
+        },
+        {
+          "month": 17,
+          "openingBalance": 7400771.8835823685,
+          "interest": 6167.309902985307,
+          "topUp": 456789,
+          "closingBalance": 7863728.193485354
+        },
+        {
+          "month": 18,
+          "openingBalance": 7863728.193485354,
+          "interest": 6553.106827904462,
+          "topUp": 456789,
+          "closingBalance": 8327070.300313259
+        },
+        {
+          "month": 19,
+          "openingBalance": 8327070.300313259,
+          "interest": 6939.225250261049,
+          "topUp": 456789,
+          "closingBalance": 8790798.52556352
+        },
+        {
+          "month": 20,
+          "openingBalance": 8790798.52556352,
+          "interest": 7325.6654379696,
+          "topUp": 456789,
+          "closingBalance": 9254913.19100149
+        },
+        {
+          "month": 21,
+          "openingBalance": 9254913.19100149,
+          "interest": 7712.427659167909,
+          "topUp": 456789,
+          "closingBalance": 9719414.618660659
+        },
+        {
+          "month": 22,
+          "openingBalance": 9719414.618660659,
+          "interest": 8099.512182217216,
+          "topUp": 456789,
+          "closingBalance": 10184303.130842876
+        },
+        {
+          "month": 23,
+          "openingBalance": 10184303.130842876,
+          "interest": 8486.919275702397,
+          "topUp": 456789,
+          "closingBalance": 10649579.050118579
+        }
+      ]
+    },
+    "createdAt": "2026-12-18T12:02:57.097Z"
+  },
+  {
+    "id": "20b07572-49ba-4a06-8a9e-c6de474fb792",
+    "input": {
+      "initialAmount": 1000,
+      "monthlyTopUp": 100,
+      "annualRate": 12,
+      "months": 2,
+      "capitalization": "monthly"
+    },
+    "result": {
+      "finalBalance": 1221.1,
+      "totalContributed": 1200,
+      "interestEarned": 21.09999999999991,
+      "category": "compound",
+      "categoryLabel": "Compound growth",
+      "capitalization": "monthly",
+      "schedule": [
+        {
+          "month": 1,
+          "openingBalance": 1000,
+          "interest": 10,
+          "topUp": 100,
+          "closingBalance": 1110
+        },
+        {
+          "month": 2,
+          "openingBalance": 1110,
+          "interest": 11.1,
+          "topUp": 100,
+          "closingBalance": 1221.1
+        }
+      ]
+    },
+    "createdAt": "2026-12-18T12:34:14.764Z"
+  },
+  {
+    "id": "b34a6ca3-660c-4668-b1b6-496b8bd858a9",
+    "input": {
+      "initialAmount": 12345,
+      "monthlyTopUp": 6543,
+      "annualRate": 12,
+      "months": 12,
+      "capitalization": "monthly"
+    },
+    "result": {
+      "finalBalance": 96892.27221232695,
+      "totalContributed": 90861,
+      "interestEarned": 6031.272212326949,
+      "category": "compound",
+      "categoryLabel": "Compound growth",
+      "capitalization": "monthly",
+      "schedule": [
+        {
+          "month": 1,
+          "openingBalance": 12345,
+          "interest": 123.45,
+          "topUp": 6543,
+          "closingBalance": 19011.45
+        },
+        {
+          "month": 2,
+          "openingBalance": 19011.45,
+          "interest": 190.11450000000002,
+          "topUp": 6543,
+          "closingBalance": 25744.5645
+        },
+        {
+          "month": 3,
+          "openingBalance": 25744.5645,
+          "interest": 257.445645,
+          "topUp": 6543,
+          "closingBalance": 32545.010145
+        },
+        {
+          "month": 4,
+          "openingBalance": 32545.010145,
+          "interest": 325.45010145000003,
+          "topUp": 6543,
+          "closingBalance": 39413.46024645
+        },
+        {
+          "month": 5,
+          "openingBalance": 39413.46024645,
+          "interest": 394.1346024645,
+          "topUp": 6543,
+          "closingBalance": 46350.5948489145
+        },
+        {
+          "month": 6,
+          "openingBalance": 46350.5948489145,
+          "interest": 463.505948489145,
+          "topUp": 6543,
+          "closingBalance": 53357.10079740365
+        },
+        {
+          "month": 7,
+          "openingBalance": 53357.10079740365,
+          "interest": 533.5710079740364,
+          "topUp": 6543,
+          "closingBalance": 60433.671805377686
+        },
+        {
+          "month": 8,
+          "openingBalance": 60433.671805377686,
+          "interest": 604.3367180537768,
+          "topUp": 6543,
+          "closingBalance": 67581.00852343146
+        },
+        {
+          "month": 9,
+          "openingBalance": 67581.00852343146,
+          "interest": 675.8100852343147,
+          "topUp": 6543,
+          "closingBalance": 74799.81860866578
+        },
+        {
+          "month": 10,
+          "openingBalance": 74799.81860866578,
+          "interest": 747.9981860866578,
+          "topUp": 6543,
+          "closingBalance": 82090.81679475243
+        },
+        {
+          "month": 11,
+          "openingBalance": 82090.81679475243,
+          "interest": 820.9081679475244,
+          "topUp": 6543,
+          "closingBalance": 89454.72496269995
+        },
+        {
+          "month": 12,
+          "openingBalance": 89454.72496269995,
+          "interest": 894.5472496269996,
+          "topUp": 6543,
+          "closingBalance": 96892.27221232695
+        }
+      ]
+    },
+    "createdAt": "2026-12-18T13:03:52.740Z"
   }
 ]

@@ -15,20 +15,20 @@ npm test
 npm start
 ```
 
-Open <http://localhost:3000>. Set `PORT` to use another port. `DATA_FILE` optionally selects a different JSON history file; by default, calculations are stored in `data/history.json`.
+Open [http://localhost:3000](http://localhost:3000). Set `PORT` to use another port. `DATA_FILE` optionally selects a different JSON history file; by default, calculations are stored in `data/history.json`.
 
 ## Endpoints
 
-| Method | Path | Purpose |
-| --- | --- | --- |
-| GET | `/` | Calculator form |
-| GET | `/style.css` | Stylesheet |
-| POST | `/calculate` | Calculate from an `application/x-www-form-urlencoded` form |
-| GET | `/api/calculate` | Calculate from query parameters: `initialAmount`, `monthlyTopUp`, `annualRate`, `months`, `capitalization` (`monthly` or `none`) |
-| GET | `/api/history?limit=20` | Recent calculation history (limit 1–100; default 20) |
-| DELETE | `/api/history` | Clear history |
-| GET | `/api/history.csv` | Download history as CSV |
-| GET | `/about` | Variant and assignment information |
+| Method | Path                      | Purpose                                                                                                                                        |
+| ------ | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| GET    | `/`                     | Calculator form                                                                                                                                |
+| GET    | `/style.css`            | Stylesheet                                                                                                                                     |
+| POST   | `/calculate`            | Calculate from an `application/x-www-form-urlencoded` form                                                                                   |
+| GET    | `/api/calculate`        | Calculate from query parameters: `initialAmount`, `monthlyTopUp`, `annualRate`, `months`, `capitalization` (`monthly` or `none`) |
+| GET    | `/api/history?limit=20` | Recent calculation history (limit 1–100; default 20)                                                                                          |
+| DELETE | `/api/history`          | Clear history                                                                                                                                  |
+| GET    | `/api/history.csv`      | Download history as CSV                                                                                                                        |
+| GET    | `/about`                | Variant and assignment information                                                                                                             |
 
 Invalid form or API inputs return 400 with field errors. Oversized form bodies return 413. Unknown paths return 404; unsupported methods on known paths return 405 with an `Allow` header. Server failures return a generic 500 message.
 
