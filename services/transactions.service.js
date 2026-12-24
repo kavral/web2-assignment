@@ -1,0 +1,6 @@
+import * as repository from '../models/transactions.repository.js';
+export const categories = ['Food', 'Transport', 'Housing', 'Utilities', 'Health', 'Education', 'Entertainment', 'Salary', 'Other'];
+export async function listTransactions({ q = '', type = '', sort = 'date', order = 'desc' } = {}) { let rows = await repository.findAll(); const term = String(q).toLowerCase(); if (term) rows = rows.filter(row => [row.note, row.category, row.type, row.currency].some(value => String(value).toLowerCase().includes(term))); if (type) rows = rows.filter(row => row.type === type); rows.sort((a,b) => String(a[sort]).localeCompare(String(b[sort]), undefined, { numeric: true }) * (order === 'desc' ? -1 : 1)); return rows; }
+export const getTransaction = id => repository.findById(id);
+export async function saveTransaction(data, id) { const rows = await repository.findAll(); if (rows.some(row => row.id !== id && row.type === data.type && row.date === data.date && row.amount === data.amount && row.category === data.category && row.note === data.note)) throw Object.assign(new Error('An identical transaction already exists.'), { status: 409 }); return id ? repository.replace(id, data) : repository.insert(data); }
+export const removeTransaction = id => repository.deleteById(id);

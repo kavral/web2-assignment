@@ -1,0 +1,35 @@
+<%- include('partials/header',{title}) %>
+<h1>Deposit with monthly top-ups</h1>
+<p class="lede">See your final balance, total contributions, interest earned, and the month-by-month schedule. Amounts are in KZT.</p>
+<% if (Object.keys(errors || {}).length) { %>
+<div class="error-box" role="alert"><h2>Check the entered values</h2><ul><% for (const message of Object.values(errors)) { %><li><%= message %></li><% } %></ul></div>
+<% } %>
+<form method="post" action="/calculator" class="calculator-form">
+  <div class="calculator-grid">
+    <label for="initialAmount">Initial amount (KZT)
+      <input id="initialAmount" name="initialAmount" type="number" inputmode="decimal" min="0" max="1000000000" step="0.01" required value="<%= values.initialAmount ?? '' %>">
+      <span class="hint">0–1,000,000,000 KZT; up to 2 decimal places.</span>
+    </label>
+    <label for="monthlyTopUp">Monthly top-up (KZT)
+      <input id="monthlyTopUp" name="monthlyTopUp" type="number" inputmode="decimal" min="0" max="1000000000" step="0.01" required value="<%= values.monthlyTopUp ?? '' %>">
+      <span class="hint">Added at the end of each month; same limits as the initial amount.</span>
+    </label>
+    <label for="annualRate">Annual rate (%)
+      <input id="annualRate" name="annualRate" type="number" inputmode="decimal" min="0" max="100" step="0.01" required value="<%= values.annualRate ?? '' %>">
+      <span class="hint">0–100%; up to 2 decimal places.</span>
+    </label>
+    <label for="months">Months
+      <input id="months" name="months" type="number" inputmode="numeric" min="1" max="600" step="1" required value="<%= values.months ?? '' %>">
+      <span class="hint">Whole number from 1 to 600.</span>
+    </label>
+  </div>
+  <label for="capitalization">Capitalization
+    <select id="capitalization" name="capitalization" required>
+      <option value="monthly" <%= values.capitalization !== 'none' ? 'selected' : '' %>>Monthly — interest compounds</option>
+      <option value="none" <%= values.capitalization === 'none' ? 'selected' : '' %>>None — simple interest</option>
+    </select>
+    <span class="hint">Monthly earns interest on the growing balance. None calculates interest only on contributed money.</span>
+  </label>
+  <button type="submit">Calculate deposit</button>
+</form>
+<%- include('partials/footer') %>
