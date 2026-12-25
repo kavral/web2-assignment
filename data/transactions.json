@@ -86,5 +86,16 @@
     "note": "Online subscription",
     "createdAt": "2026-12-08T08:00:00.000Z",
     "updatedAt": "2026-12-08T08:00:00.000Z"
+  },
+  {
+    "id": "fb828a5c-64bd-4b55-83e3-733cf08ce26f",
+    "amount": 200,
+    "type": "expense",
+    "category": "Transport",
+    "date": "2026-12-25",
+    "currency": "KZT",
+    "note": "",
+    "createdAt": "2026-12-25T13:03:13.319Z",
+    "updatedAt": "2026-12-25T13:03:13.319Z"
   }
 ]
