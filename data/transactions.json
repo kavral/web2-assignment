@@ -86,5 +86,16 @@
     "note": "Online subscription",
     "createdAt": "2026-12-08T08:00:00.000Z",
     "updatedAt": "2026-12-08T08:00:00.000Z"
+  },
+  {
+    "id": "6ddb761a-ba1d-460f-82dd-cf3bee4e4c04",
+    "amount": 20,
+    "type": "income",
+    "category": "Food",
+    "date": "2026-12-25",
+    "currency": "KZT",
+    "note": "",
+    "createdAt": "2026-12-25T10:18:29.076Z",
+    "updatedAt": "2026-12-25T10:18:29.076Z"
   }
 ]

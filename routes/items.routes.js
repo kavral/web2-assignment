@@ -1,2 +1,12 @@
-import { Router } from 'express'; import * as c from '../controllers/transactions.controller.js'; import { validate,transactionSchema } from '../middlewares/validate.js'; import { loadTransaction } from '../middlewares/load-transaction.js';
-const router=Router(); router.get('/',c.index); router.get('/new',c.createForm); router.post('/',validate(transactionSchema),c.create); router.get('/:id/edit',loadTransaction,c.editForm); router.get('/:id',loadTransaction,c.show); router.post('/:id',loadTransaction,validate(transactionSchema),c.update); router.post('/:id/delete',loadTransaction,c.destroy); export default router;
+import { Router } from 'express';
+import * as c from '../controllers/transactions.controller.js';
+import { validate,transactionSchema } from '../middlewares/validate.js';
+import { loadTransaction } from '../middlewares/load-transaction.js';
+const router=Router();
+router.get('/',c.index);
+router.get('/new',c.createForm);
+router.post('/',validate(transactionSchema),c.create);
+router.get('/:id/edit',loadTransaction,c.editForm);
+router.get('/:id',loadTransaction,c.show);
+router.post('/:id',loadTransaction,validate(transactionSchema),c.update);
+router.post('/:id/delete',loadTransaction,c.destroy); export default router;
