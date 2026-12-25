@@ -1,0 +1,1 @@
+export function notFound(req, res) { const message = `No route for ${req.method} ${req.originalUrl}`; if (req.path.startsWith('/api/')) return res.status(404).json({ error: 'NotFound', message }); return res.status(404).render('error', { title: 'Page not found', message, status: 404 }); }

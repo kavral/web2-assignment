@@ -10,8 +10,11 @@
     "test": "node --test"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=24"
   },
-  "dependencies": {},
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  },
   "private": true
 }
